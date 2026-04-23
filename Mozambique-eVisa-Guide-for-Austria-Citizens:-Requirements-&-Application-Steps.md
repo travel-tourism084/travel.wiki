@@ -1,6 +1,6 @@
 <p>Planning a trip from Austria to Mozambique? Whether you're dreaming of quiet beaches, heading for a business meeting, or just looking for something different, one thing comes first&mdash;your visa.</p>
 <figure><img src="https://supportphone-number.co.uk/wp-content/uploads/2026/04/image-1722-1024x572.png" alt="" /></figure>
-<p>The good news? It&rsquo;s no longer a complicated process. This guide breaks everything down in a clear, human way so you understand the <a href="https://mozambique-evisa.com/mozambique-evisa-for-austria-citizens/"><strong>Mozambique Visa Requirements for </strong></a>Austrian citizens without getting lost in technical details.</p>
+<p>The good news? It&rsquo;s no longer a complicated process. This guide breaks everything down in a clear, human way so you understand the <a href="https://mozambique-evisa.com/mozambique-evisa-for-austria-citizens/"><strong>Mozambique Visa Requirements for Austrian citizens</strong></a> without getting lost in technical details.</p>
 <h2><strong>Do You Need a Visa to Visit Mozambique from Austria?</strong></h2>
 <p>Yes, you need an eVisa to enter Mozambique.</p>
 <p>But you&rsquo;ve got options, and that&rsquo;s where things get easier:</p>
